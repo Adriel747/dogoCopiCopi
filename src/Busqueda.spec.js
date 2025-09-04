@@ -11,7 +11,7 @@ describe("Busqueda de Kata por nombre", () => {
         expect(result).toEqual([]);
     });
     it("Busqueda con maximo de letras permitidas", () => {
-        const result = busquedaSimple("ineasdgsdgjka sdgkj m asdgkjn gkdsdas");
+        const result = busquedaSimple("asdfasgashlgkajshlakwejhlwakjg");
         expect(result).toEqual(false);
     });
 });
