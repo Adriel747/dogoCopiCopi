@@ -94,3 +94,4 @@ function manejarSubmitCreacionKata(event, resolve, reject) {
     reject(false);
   }
 }
+

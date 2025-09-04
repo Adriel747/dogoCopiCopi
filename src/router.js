@@ -1,5 +1,5 @@
 import LoginView from '../views/loginView';
-import MaestroView from '../views/maestroView';
+import MaestroView from '../views/maestroView.js';
 import alumnoView from '../views/alumnoView.js';
 const route = (event) => {
   handleLocation();
@@ -18,13 +18,14 @@ const handleLocation = async () => {
   document.getElementById("main-page").innerHTML = html;
 
   try {
-    if (path == "/maestro") {
-      await import("./presenterMaeestro.js");
+    if(path == "/"){
+      await import("./presenterLogin.js");
+      }
+   else if (path == "/maestro") {
+      await import("../src/presenterMaeestro.js");
     }
-    else if(path == "/"){
-    await import("./presenterLogin.js");
-    }
-    if(path == "/alumno"){
+   
+    else if(path == "/alumno"){
       await import("./presenterAlumno.js")
     }
   } catch (error) {
