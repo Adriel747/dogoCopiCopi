@@ -2,7 +2,7 @@
 describe("crear un curso vacio",()=>{
    it("crearun curso vacio",()=>{
       const nombre_curso = "";
-      const max_estu = "15";
+      const max_estu = "16";
       const resul = creaCurso(nombre_curso,max_estu);
       expect(resul).toEqual();
    })
